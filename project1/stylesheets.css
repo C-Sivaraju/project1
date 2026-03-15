@@ -1,0 +1,153 @@
+.nav-link{
+        margin-left: 100px;
+        gap: 100px;
+      }
+      .nav-link:hover{
+        color: brown;
+      }  
+      .villa{
+        position: absolute;
+        top: 250px;
+        left: 300px;
+        border: 9px solid white;
+        color: blue;
+        background-color: beige;
+        
+      }
+      .place{
+       position: absolute;
+        top: 250px;
+        left: 370px;
+        border: 9px solid whitesmoke;
+        color:black;
+        background-color: rgb(201, 205, 206); 
+      }
+      .text{
+        position: absolute;
+        top: 300px;
+        left: 300px;
+        color: whitesmoke;
+        font-size: 60px;
+      }
+      .view{
+        position: absolute;
+        color: orange;
+        top: 1630px;
+        left: 600px;
+      }
+      .vide{
+        position: absolute;
+        font-size: 40px;
+        top: 1650px;
+        color: aliceblue;
+        left: 600px; ;
+      }
+      .point{
+      position: absolute;
+      top: 1770px;
+      left: 250px;
+    }
+    .pen{
+      background-color: red;
+    }
+    .logo{
+    position: relative;
+      left: 940px;
+}.fa-circle-play{
+  position: relative;
+  left: 650px;
+  font-size:50px;
+  color: whitesmoke;
+  top: -160px; 
+}
+.stats-container {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+  .stat-card {
+  position: relative;
+  background-color: lightpink;
+  padding: 10px 50px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  left: 250px;
+}
+
+.stat-content {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.stat-number {
+  font-size: 48px;
+  font-weight: 800;
+  color: orangered;
+}
+
+.stat-text {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.orange-dot {
+position: absolute;
+width: 45px;
+height: 45px;
+border-radius: 50%;
+background-color:orangered;
+top: -15px;
+right: -15px;
+}
+ .house{
+          position: relative;
+          top: 150px;
+          left: 930px;
+        }
+       .deal{
+        position: relative;
+        top: 50px;
+       }
+       .house{
+        position: absolute;
+        top: 70px;
+       }
+       .image{
+          position: relative;
+          left: -60px;
+        }
+        .data{
+          position: relative;
+          left: 200px;
+          top:-80px;
+        }
+        .contact{
+        position: relative;
+        top: -460px;
+      left: 640px;
+      color: red;
+      }
+      .us{
+        position: relative;
+        top: -450px;
+        left: 570px;
+        color: aliceblue;
+      }
+      .map{
+        position: relative;
+        top: -390px;
+        left: 150px;
+      }
+      .mail{
+        position: relative;
+        top: -320px;
+        left: 150px;
+      }
+      .form{
+        position: relative;
+        top: -870px;
+        left: 950px;
+      }
