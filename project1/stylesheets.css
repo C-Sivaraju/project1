@@ -27,7 +27,7 @@
         top: 300px;
         left: 300px;
         color: whitesmoke;
-        font-size: 60px;
+        font-size: 50px;
       }
       .view{
         position: absolute;
@@ -102,27 +102,14 @@ background-color:orangered;
 top: -15px;
 right: -15px;
 }
- .house{
-          position: relative;
-          top: 150px;
-          left: 930px;
-        }
        .deal{
         position: relative;
         top: 50px;
        }
-       .house{
-        position: absolute;
-        top: 70px;
-       }
-       .image{
-          position: relative;
-          left: -60px;
-        }
         .data{
           position: relative;
           left: 200px;
-          top:-80px;
+          top:-40px;
         }
         .contact{
         position: relative;
@@ -150,4 +137,56 @@ right: -15px;
         position: relative;
         top: -870px;
         left: 950px;
+      }
+      .home{
+         position: absolute;
+        top: 150px;
+        left:600px;
+        border: 9px solid white;
+        color: black;
+        background-color: beige;
+
+      }
+      .proper{
+        position:relative;
+        font-size: 50px;
+        top: -250px;
+        color: aliceblue;
+        left: 550px;
+      }
+      .pag{
+        position: relative;
+        left: 900px;
+      }
+      .box{
+        position: relative;
+        left: 950px;
+        top: -380px;
+      }
+      .de{
+        position: absolute;
+        background-color: lightpink;
+        top: 1050px;
+        left: 20px;
+      }
+      .del{
+        position: relative;
+        top: -240px;
+        left: 20px;
+      }
+      .det{
+        position: relative;
+        top: -220px;
+      }
+      .deta{
+        position: relative;
+        top: -190px;
+      }
+      .col{
+        position: relative;
+        top: -150px;
+      }
+      .colo{
+        position: relative;
+        top: -80px;
       }
