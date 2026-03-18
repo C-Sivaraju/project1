@@ -190,3 +190,27 @@ right: -15px;
         position: relative;
         top: -80px;
       }
+      .con{
+        position: relative;
+        color: brown;
+        left: 100px;
+      }
+    .fm{
+      position: relative;
+      left: 850px;
+      top: -260px;
+    }
+    .tou{
+      position: relative;
+      left: 100px;
+    }
+    .para{
+      position: relative;
+      left: 100px;
+      top: 30px;
+    }
+    .xo{
+      position: relative;
+      left: 100px;
+      top: 60px;
+    }
